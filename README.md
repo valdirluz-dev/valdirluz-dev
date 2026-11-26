@@ -13,7 +13,7 @@
 
 ---
 
-<img width="1535" height="1024" alt="targettechstack" src="https://github.com/user-attachments/assets/4bf9867b-19ac-4ad6-8410-84866975316c" />
+<img width="1535" height="1024" alt="5cead90c-59b9-4cf8-a798-06cea8d7962c" src="https://github.com/user-attachments/assets/ae127755-6157-41e0-8bdb-112d3ed95d3f" />
 
 ---
 
@@ -30,10 +30,10 @@ Building high-productivity ecosystems through modular components, clean architec
 
 - <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">  Currently focused on
   - ☕ Studying java and Spring Boot
-  - 🎨 Learning HTML, CSS
+  - 🎨 Learning React and NextJS
   - 🌐 Studying JS, TS and ângular
   - 🛠 Learning Linux and networks
-  - ☁️ Studying Docker, Kubernetes and Cloud Services
+  - ☁️ Studying Docker and AWS
 
 ---
 
@@ -43,25 +43,64 @@ Building high-productivity ecosystems through modular components, clean architec
 
 ---
 
-<details>
-  <summary><h3>🧠 Core Focus</h3></summary>
-  <img width="1600" height="220" alt="VLTech_Banner (1)" src="https://github.com/user-attachments/assets/effc83f8-2c26-4210-875d-8fb77de74d76" />
-</details>
-
----
-
-<details>
-  <summary><h3>🎯 Current Goals </h3></summary>
-  <img width="1600" height="220" alt="VLTech_Banner (2)" src="https://github.com/user-attachments/assets/f1e283c5-e101-49f9-b943-d1e279ea1147" />
-</details>
-
----
-
-<details>
+<details open>
   <summary><h3> 📘 Top Projects </h3></summary>
-  <div align="center">
-  <img width="1408" height="768" alt="comingsoon" src="https://github.com/user-attachments/assets/4adbb434-a640-4969-8d4c-c57c6b7267e8" />
-  </div>
+  
+
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/valdirluz-dev/sistema-colegio-c">Sistema Colégio</a>
+      </h3>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SQLite3-003B57?style=flat&logo=sqlite&logoColor=white"/>
+      <br><br>
+      Sistema desenvolvido em C para gerenciamento de informações escolares, utilizando SQLite3 para persistência de dados e Docker para conteinerização.
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/valdirluz-dev/frotasync">FrotaSync</a>
+      </h3>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white"/>
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white"/>
+      <br><br>
+      Sistema de gerenciamento de frotas, desenvolvido com Next.js e Tailwind CSS, utilizando PostgreSQL e Flyway para gerenciamento do banco de dados e migrações.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/valdirluz-dev/minhas-notas">Minhas Notas</a>
+      </h3>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
+      <br><br>
+      Aplicação web para criação, organização e gerenciamento de anotações, utilizando HTML, CSS e JavaScript.
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/valdirluz-dev/projeto_ong_pet">Projeto ONG PET</a>
+      </h3>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white"/>
+      <br><br>
+      Aplicação desenvolvida para apoiar uma ONG de proteção animal, utilizando Next.js no frontend e Spring Boot no backend, com PostgreSQL, Docker e Flyway.
+    </td>
+  </tr>
+</table>
+
+
 </details>
 
 ---
@@ -95,7 +134,7 @@ Building high-productivity ecosystems through modular components, clean architec
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=valdirluz-dev&color=1e40af&style=for-the-badge&label=VIEWS)
 
-Any fool can write code that a computer can understand. Good programmers write code that humans can understand." 
+"Any fool can write code that a computer can understand. Good programmers write code that humans can understand." 
 <br> 
 <p>- Martin Fowler</p>
 
